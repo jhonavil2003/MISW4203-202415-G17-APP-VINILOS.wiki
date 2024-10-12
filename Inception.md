@@ -1,4 +1,4 @@
-### Reuniones del equipo:
+### Reuniones del equipo
 * Semana 01 (09 de octubre - 08:00P.M.) [Bitácora](https://uniandes-my.sharepoint.com/:w:/g/personal/af_villamizarr1_uniandes_edu_co/EescvZ6WIt5Oj59qbgELlX0B7xMIM-6Obwa7sxX7iwLuwg?e=FlrHek)
 * Semana 02 (15 de octubre - 07:00P.M)
 
