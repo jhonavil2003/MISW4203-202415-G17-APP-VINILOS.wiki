@@ -14,3 +14,7 @@
 | HU06 | Consultar la información detallada de un coleccionista | 1. Desarrollo de componente UI <br>2. Artefactos de pruebas |              | 3      |
 | HU07 | Crear álbum | 1. Desarrollo de componente UI <br>2. Artefactos de pruebas |              | 3      |
 | HU08 | Asociar tracks con un álbum | 1. Desarrollo de componente UI <br>2. Artefactos de pruebas |              | 3      |
+
+### Diseño UX/UI
+
+[Link a Figma](https://www.figma.com/design/8BJ36VmtwDfUK9tylgjSbL/ja.reyesr1's-team-library?node-id=2312-2&t=OEApMdtQ3dCYpqzv-1)
