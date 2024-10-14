@@ -4,6 +4,8 @@
 
 ### Backlog de Producto
 
+[Board del proyecto](https://github.com/users/jhonavil2003/projects/3)
+
 | ID   | Descripción                                      | Tareas                                                   | Puntos de HU | Sprint |
 | ---- | ------------------------------------------------ | -------------------------------------------------------- | ------------ | ------ |
 | HU01 | Consultar catálogo de álbumes                    | 1. Desarrollo de componente UI <br>2. Artefactos de pruebas |              | 1      |
