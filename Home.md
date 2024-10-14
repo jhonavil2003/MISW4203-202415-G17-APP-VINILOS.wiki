@@ -1,5 +1,5 @@
 
-# Ingeniería de software móvil.
+# Ingeniería de software para aplicaciones móviles.
 
 ### Equipo
 
