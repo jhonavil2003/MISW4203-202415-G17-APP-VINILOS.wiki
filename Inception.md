@@ -1,6 +1,6 @@
 ### Reuniones del equipo
 * Semana 01 (09 de octubre - 08:00P.M.) [Bitácora](https://uniandes-my.sharepoint.com/:w:/g/personal/af_villamizarr1_uniandes_edu_co/EescvZ6WIt5Oj59qbgELlX0B7xMIM-6Obwa7sxX7iwLuwg?e=FlrHek)
-* Semana 02 (15 de octubre - 07:00P.M)
+* Semana 02 (16 de octubre - 07:00P.M) [Vídeo](https://uniandes-my.sharepoint.com/:v:/g/personal/ja_reyesr1_uniandes_edu_co/EU-MiZ9T1oBKhBV24eKMUVcBcoANxBz_fw9C-lKJ5yjdjA?e=NmhtZG)
 
 ### Backlog de Producto
 
