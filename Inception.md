@@ -8,7 +8,7 @@
 
 | ID   | Descripción                                      | Tareas                                                   | Puntos de HU | Sprint |
 | ---- | ------------------------------------------------ | -------------------------------------------------------- | ------------ | ------ |
-| [HU01](HU01) | Consultar catálogo de álbumes                    |  - Diseño de la interfaz de usuario <br>- Implementar servicio para el consumo del endpoint de información de un álbum<br>- Pruebas Unitarias<br>- Pruebas funcionales<br>- Integración y despliegue |              | 1      |
+| [HU01](HU01) | Consultar catálogo de álbumes                    |  - Diseño de la interfaz de usuario <br>- Implementar servicio para el consumo del endpoint de listado de álbumes<br>- Pruebas Unitarias<br>- Pruebas funcionales<br>- Integración y despliegue |              | 1      |
 | [HU02](HU02) | Consultar la información detallada de un álbum | - Diseño de la interfaz de usuario <br>- Implementar servicio para el consumo del endpoint de información de un álbum<br>- Pruebas Unitarias<br>- Pruebas funcionales<br>- Integración y despliegue |              | 1      |
 | HU03 | Consultar el listado de artistas | 1. Desarrollo de componente UI <br>2. Artefactos de pruebas |              | 2      |
 | HU04 | Consultar la información detallada de un artista | 1. Desarrollo de componente UI <br>2. Artefactos de pruebas |              | 2      |
