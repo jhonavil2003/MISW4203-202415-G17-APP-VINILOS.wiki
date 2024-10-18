@@ -12,8 +12,8 @@
 | [HU02](HU02) | Consultar la información detallada de un álbum | - Diseño de la interfaz de usuario <br>- Implementar servicio para el consumo del endpoint de información de un álbum<br>- Pruebas Unitarias<br>- Pruebas funcionales<br>- Integración y despliegue |              | 1      |
 | HU03 | Consultar el listado de artistas | 1. Desarrollo de componente UI <br>2. Artefactos de pruebas |              | 2      |
 | HU04 | Consultar la información detallada de un artista | 1. Desarrollo de componente UI <br>2. Artefactos de pruebas |              | 2      |
-| HU05 | Consultar listado de coleccionistas | 1. Desarrollo de componente UI <br>2. Artefactos de pruebas |              | 2      |
-| HU06 | Consultar la información detallada de un coleccionista | 1. Desarrollo de componente UI <br>2. Artefactos de pruebas |              | 3      |
+| [HU05](HU05) | Consultar listado de coleccionistas | 1. Desarrollo de componente UI <br>2. Artefactos de pruebas |              | 2      |
+| [HU06](HU06) | Consultar la información detallada de un coleccionista | 1. Desarrollo de componente UI <br>2. Artefactos de pruebas |              | 3      |
 | HU07 | Crear álbum | 1. Diseño de la interfaz <br>2. Implementar consumo de servicio para crear album <br>3. Pruebas Unitarias <br>4. Pruebas funcionales <br>5. Despliegue  |              | 3      |
 | HU08 | Asociar tracks con un álbum | 1. Diseño de la interfaz <br>2. Implementar consumo de servicio para asociar track con un album <br>3. Pruebas Unitarias <br>4. Pruebas funcionales <br>5. Despliegue  |              | 3      |
 
