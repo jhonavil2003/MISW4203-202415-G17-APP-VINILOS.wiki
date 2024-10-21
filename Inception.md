@@ -20,3 +20,7 @@
 ### Diseño UX/UI
 
 [Link prototipo en Figma](https://www.figma.com/proto/HJxjowM4zFXUEla4VB5pj3/Figma-basics?node-id=1669-162202&node-type=canvas&t=dxmr1L19mJdq323P-0&scaling=min-zoom&content-scaling=fixed&page-id=1669%3A162202&starting-point-node-id=611%3A756)
+
+### Retrospectiva DAKI
+
+[Link a board de Miro](https://miro.com/app/board/uXjVLQQumUM=/?share_link_id=847490825387)
