@@ -14,7 +14,7 @@
 | [HU04](HU04) | Consultar la información detallada de un artista | - Diseño de la interfaz de usuario. <br> - Implementar servicio para el consumo del endpoint de información de un artista. <br> - Pruebas unitarias. <br> - Pruebas funcionales. <br> - Integración y despliegue. | 3            | 2      |
 | [HU05](HU05) | Consultar listado de coleccionistas | - Diseño de la interfaz de usuario. <br> - Implementar servicio para el consumo del endpoint de listado de coleccionistas. <br> - Pruebas unitarias. <br> - Pruebas funcionales. <br> - Integración y despliegue. | 5            | 2      |
 | [HU06](HU06) | Consultar la información detallada de un coleccionista | - Diseño de la interfaz de usuario. <br> - Implementar servicio para el consumo del endpoint de información de un coleccionista. <br> - Pruebas unitarias. <br> - Pruebas funcionales. <br> - Integración y despliegue.| 3            | 3      |
-| HU07 | Crear álbum | 1. Diseño de la interfaz <br>2. Implementar consumo de servicio para crear album <br>3. Pruebas Unitarias <br>4. Pruebas funcionales <br>5. Despliegue  | 5            | 3      |
+| [HU07](HU07) | Crear álbum | 1. Diseño de la interfaz <br>2. Implementar consumo de servicio para crear album <br>3. Pruebas Unitarias <br>4. Pruebas funcionales <br>5. Despliegue  | 5            | 3      |
 | HU08 | Asociar tracks con un álbum | 1. Diseño de la interfaz <br>2. Implementar consumo de servicio para asociar track con un album <br>3. Pruebas Unitarias <br>4. Pruebas funcionales <br>5. Despliegue  | 3            | 3      |
 
 ### Diseño UX/UI
