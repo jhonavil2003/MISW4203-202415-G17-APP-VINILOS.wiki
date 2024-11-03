@@ -1,6 +1,6 @@
 ### Reuniones del equipo
 - Semana 01 (22 de octubre - 07:00 P.M.) [Vídeo](https://uniandes-my.sharepoint.com/:v:/g/personal/ja_reyesr1_uniandes_edu_co/EYpi6x79JkdJgS3dO8ATvBwBL6yCFMPk_guGqWxus4UVHw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=W4dErx)
-- Semana 02
+- Semana 02 (28 de octubre - 07:00 P.M.) [Bitácora](https://docs.google.com/document/d/1YxJZ9yVa05yIJrPv3NIlTLL-xDudAmKNgtQ57lRjujU/edit?usp=sharing)
 
 ### Estrategia de pruebas
 
