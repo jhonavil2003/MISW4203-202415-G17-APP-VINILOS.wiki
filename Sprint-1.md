@@ -5,3 +5,5 @@
 ### Estrategia de pruebas
 
 [Link](https://docs.google.com/document/d/1tzj681tyRQadL1JEYXHHmlBUi95RhShh/edit?usp=sharing&ouid=102224519642465841892&rtpof=true&sd=true) al documento
+
+[Pruebas exploratorias](https://uniandes-my.sharepoint.com/:x:/g/personal/ja_reyesr1_uniandes_edu_co/EVZ9X5y_le9FiSUf4_w43DIBM4Z-5IoZTPe_sk9nt-yZcQ?e=T4byw3)
