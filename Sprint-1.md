@@ -8,5 +8,5 @@
 * [Documento de arquitectura](https://uniandes-my.sharepoint.com/:b:/g/personal/ja_reyesr1_uniandes_edu_co/EXR8Z9v34ehMrHBezmyPuokBrQS2-n3ed86Y_PfoVE94NQ?e=6Cjfo0)
 * [Release y APK](https://github.com/jhonavil2003/MISW4203-202415-G17-APP-VINILOS/releases/tag/Sprint_1)
 
-### Incidencias encontradas
+### Incidencias encontradas (Reporte de defectos)
 [[BUG] Visualizar lista de álbumes desde la vista de detalle de un álbum por medio del botón "Álbumes".](https://github.com/jhonavil2003/MISW4203-202415-G17-APP-VINILOS/issues/41)
