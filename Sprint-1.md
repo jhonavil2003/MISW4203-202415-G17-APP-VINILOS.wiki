@@ -10,3 +10,6 @@
 
 ### Incidencias encontradas (Reporte de defectos)
 [[BUG] Visualizar lista de álbumes desde la vista de detalle de un álbum por medio del botón "Álbumes".](https://github.com/jhonavil2003/MISW4203-202415-G17-APP-VINILOS/issues/41)
+
+### Retrospectiva
+[Tablero DAKI](https://miro.com/app/board/uXjVLJUhE6I=/?share_link_id=516835961783)
