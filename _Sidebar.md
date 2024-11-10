@@ -20,5 +20,12 @@
 * [Retrospectiva DAKI](https://github.com/jhonavil2003/MISW4203-202415-G17-APP-VINILOS/wiki/Sprint-1#retrospectiva)
 
 **Sprint 02** [Link](https://github.com/jhonavil2003/MISW4203-202415-G17-APP-VINILOS/wiki/Sprint-2)
+* [Reuniones del equipo](https://github.com/jhonavil2003/MISW4203-202415-G17-APP-VINILOS/wiki/Sprint-2#reuniones-del-equipo)
+* [Estrategia de pruebas](https://github.com/jhonavil2003/MISW4203-202415-G17-APP-VINILOS/wiki/Sprint-2#entregables)
+* [Pruebas exploratorias](https://github.com/jhonavil2003/MISW4203-202415-G17-APP-VINILOS/wiki/Sprint-2#entregables)
+* [Diagramas de arquitectura](https://github.com/jhonavil2003/MISW4203-202415-G17-APP-VINILOS/wiki/Sprint-2#entregables)
+* [Análisis de desempeño](https://github.com/jhonavil2003/MISW4203-202415-G17-APP-VINILOS/wiki/Sprint-2#entregables)
+* [Release y APK](https://github.com/jhonavil2003/MISW4203-202415-G17-APP-VINILOS/wiki/Sprint-2#entregables)
+* [Incidencias encontradas](https://github.com/jhonavil2003/MISW4203-202415-G17-APP-VINILOS/wiki/Sprint-2#incidencias-encontradas-reporte-de-defectos)
 
 **Sprint 03** [Link](https://github.com/jhonavil2003/MISW4203-202415-G17-APP-VINILOS/wiki/Sprint-3)
