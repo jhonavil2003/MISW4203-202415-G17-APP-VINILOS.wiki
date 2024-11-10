@@ -3,10 +3,11 @@
 - Semana 02
 
 ### Entregables
-* [Estrategia de pruebas]
+* [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/ja_reyesr1_uniandes_edu_co/ETjh8qKBeOhMvR4pRzuol84B9C7Z7MqHjAbLRtpbT2e2Uw?e=bSiflt)
 * [Pruebas exploratorias](https://uniandes-my.sharepoint.com/:x:/g/personal/ja_reyesr1_uniandes_edu_co/EVZ9X5y_le9FiSUf4_w43DIBM4Z-5IoZTPe_sk9nt-yZcQ?e=T4byw3)
-* [Documento de arquitectura]
+* [Documento de arquitectura](https://uniandes-my.sharepoint.com/:w:/g/personal/ja_reyesr1_uniandes_edu_co/EX93xvTys8lOv22LHivQoBoBsOkc-pW34AaYZdKSGNWYZQ?e=5JjKuo)
 * [Release y APK]
-* [Análisis de desempeño] Contiene el detalle de las micro-optimizaciones realizadas, reporte de perfilamiento de la app, detalle de las prácticas que se usaron para el consumo de memoria, implementación de co-rutinas.
+* [Análisis de desempeño](https://uniandes-my.sharepoint.com/:w:/g/personal/ja_reyesr1_uniandes_edu_co/EbV9uSovakRAruEEfvCCNPABTnJUAiqwmd8hQtIayVqnFQ?e=qwKhW9) Contiene el detalle de las micro optimizaciones realizadas, reporte de perfilamiento de la app, detalle de las prácticas que se usaron para el consumo de memoria, implementación de co-rutinas.
+
 ### Incidencias encontradas (Reporte de defectos)
 TODO
