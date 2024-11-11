@@ -1,5 +1,5 @@
 ### Reuniones del equipo
-- Semana 01 (05 de noviembre - 08:00 P.M.) [Vídeo]()
+- Semana 01 (05 de noviembre - 08:00 P.M.) [Vídeo](https://uniandes-my.sharepoint.com/:v:/r/personal/ja_reyesr1_uniandes_edu_co/Documents/Grabaciones/Weekly%20aplicaciones%20m%C3%B3viles-20241105_203021-Meeting%20Recording.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=lgzuyI)
 - Semana 02
 
 ### Entregables
