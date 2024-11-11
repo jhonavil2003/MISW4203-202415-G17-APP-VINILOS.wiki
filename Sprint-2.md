@@ -3,6 +3,7 @@
 - Semana 02
 
 ### Entregables
+* [Reflexión de la estimación de la iteración 1](https://github.com/jhonavil2003/MISW4203-202415-G17-APP-VINILOS/wiki/Reflexion-Sprint-1)
 * [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/ja_reyesr1_uniandes_edu_co/ETjh8qKBeOhMvR4pRzuol84B9C7Z7MqHjAbLRtpbT2e2Uw?e=bSiflt)
 * [Pruebas exploratorias](https://uniandes-my.sharepoint.com/:x:/g/personal/ja_reyesr1_uniandes_edu_co/EVZ9X5y_le9FiSUf4_w43DIBM4Z-5IoZTPe_sk9nt-yZcQ?e=T4byw3)
 * [Documento de arquitectura](https://uniandes-my.sharepoint.com/:w:/g/personal/ja_reyesr1_uniandes_edu_co/EX93xvTys8lOv22LHivQoBoBsOkc-pW34AaYZdKSGNWYZQ?e=5JjKuo)
