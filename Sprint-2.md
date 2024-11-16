@@ -1,6 +1,6 @@
 ### Reuniones del equipo
 - Semana 01 (05 de noviembre - 08:00 P.M.) [Vídeo](https://uniandes-my.sharepoint.com/:v:/g/personal/ja_reyesr1_uniandes_edu_co/EX7BEeHc-QlLicEWijBfrEgBli6n4XDEmEcq0v9MZqTV3Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=UJrTUL)
-- Semana 02
+- Semana 02 (12 de noviembre - 7:00 P.M.) [Vídeo](https://uniandes-my.sharepoint.com/:v:/g/personal/ja_reyesr1_uniandes_edu_co/EbeYCm1zDCVBrpgMG2THfpIBi4xjM9sv5hQL78gkOMhVqA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=1TLD1O)
 
 ### Entregables
 * [Reflexión de la estimación de la iteración 1](https://github.com/jhonavil2003/MISW4203-202415-G17-APP-VINILOS/wiki/Reflexion-Sprint-1)
