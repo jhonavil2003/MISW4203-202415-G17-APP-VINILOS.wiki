@@ -10,5 +10,5 @@
 * [Release y APK]
 * [Análisis de desempeño](https://uniandes-my.sharepoint.com/:w:/g/personal/ja_reyesr1_uniandes_edu_co/EbV9uSovakRAruEEfvCCNPABTnJUAiqwmd8hQtIayVqnFQ?e=qwKhW9) Contiene el detalle de las micro optimizaciones realizadas, reporte de perfilamiento de la app, detalle de las prácticas que se usaron para el consumo de memoria, implementación de co-rutinas.
 
-### Incidencias encontradas (Reporte de defectos)
-TODO
+### Retrospectiva DAKI
+[Link a board de Miro](https://miro.com/app/board/uXjVLA__UYs=/?share_link_id=116102964337)
